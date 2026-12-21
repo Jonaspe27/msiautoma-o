@@ -1,6 +1,6 @@
 # msi-api
 
-API do site da MSI. Recebe os chamados técnicos do formulário e envia por e-mail usando o Resend.
+API do site da MSI. Recebe os chamados técnicos e os pedidos de orçamento de usinagem do formulário e envia por e-mail usando o Resend.
 
 ## Render (Web Service)
 

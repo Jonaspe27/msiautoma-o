@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>MSI | Automação & Manutenção Industrial em Contagem/MG</title>
-  <meta name="description" content="MSI Automação e Manutenção Industrial — manutenção de máquinas de usinagem CNC e convencionais, automação, painéis elétricos, laboratório eletrônico industrial e contratos de manutenção. Atendimento em MG, SP, ES e todo o Brasil.">
+  <meta name="description" content="MSI Automação e Manutenção Industrial — manutenção de máquinas de usinagem CNC e convencionais, usinagem de peças em torno CNC sob desenho, automação, painéis elétricos, laboratório eletrônico industrial e contratos de manutenção. Atendimento em MG, SP, ES e todo o Brasil.">
   <meta name="theme-color" content="#070707">
   <link rel="canonical" href="https://msiautoma-o.onrender.com/">
 
@@ -18,7 +18,7 @@
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="MSI Automação & Manutenção Industrial">
   <meta property="og:title" content="MSI | Automação & Manutenção Industrial">
-  <meta property="og:description" content="Manutenção de máquinas CNC e convencionais, automação, painéis elétricos e laboratório eletrônico industrial. Atendimento em todo o Brasil.">
+  <meta property="og:description" content="Manutenção de máquinas CNC e convencionais, usinagem de peças em torno CNC sob desenho, automação, painéis elétricos e laboratório eletrônico industrial. Atendimento em todo o Brasil.">
   <meta property="og:url" content="https://msiautoma-o.onrender.com/">
   <meta property="og:image" content="https://msiautoma-o.onrender.com/og-image.jpg">
   <meta property="og:image:width" content="1200">
@@ -31,7 +31,7 @@
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     "name": "MSI Automação & Manutenção Industrial",
-    "description": "Manutenção de máquinas de usinagem CNC e convencionais, automação industrial, painéis elétricos e laboratório eletrônico industrial.",
+    "description": "Manutenção de máquinas de usinagem CNC e convencionais, usinagem de peças em torno CNC sob desenho, automação industrial, painéis elétricos e laboratório eletrônico industrial.",
     "url": "https://msiautoma-o.onrender.com/",
     "logo": "https://msiautoma-o.onrender.com/logo-msi.webp",
     "image": "https://msiautoma-o.onrender.com/og-image.jpg",
@@ -77,6 +77,7 @@
         <a href="#inicio">Início</a>
         <a href="#sobre">A MSI</a>
         <a href="#servicos">Serviços</a>
+        <a href="#usinagem">Usinagem</a>
         <a href="#maquinas">Máquinas</a>
         <a href="#contratos">Contratos</a>
         <a href="#laboratorio">Laboratório</a>
@@ -103,15 +104,17 @@
 
           <div class="hero-actions">
             <a class="btn btn-primary" href="https://wa.me/5531980251809?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20MSI%20e%20gostaria%20de%20solicitar%20um%20atendimento." target="_blank" rel="noopener">
-              Solicitar atendimento <b aria-hidden="true">→</b>
+              <svg class="ico" aria-hidden="true"><use href="#i-whatsapp"/></svg> Solicitar atendimento
             </a>
-            <a class="btn btn-outline" href="#servicos">Conhecer serviços</a>
+            <a class="btn btn-outline" href="#chamado" data-tipo="manutencao">Abrir chamado <b aria-hidden="true">→</b></a>
+            <a class="btn btn-link" href="#servicos">Conhecer serviços</a>
           </div>
 
           <div class="hero-points">
             <span>✓ Atendimento em todo o Brasil</span>
             <span>✓ Suporte internacional</span>
             <span>✓ Campo + laboratório</span>
+            <span>✓ Usinagem em torno CNC</span>
           </div>
         </div>
 
@@ -207,11 +210,44 @@
       </div>
     </section>
 
+
+    <section class="section machining" id="usinagem">
+      <div class="container machining-grid">
+        <div class="machining-copy">
+          <span class="eyebrow">03 • USINAGEM CNC</span>
+          <h2>Peças torneadas <span>sob desenho.</span></h2>
+          <p>
+            A MSI também fabrica peças em torno CNC a partir do desenho técnico do cliente,
+            com o mesmo cuidado técnico que aplicamos na manutenção das suas máquinas.
+          </p>
+          <p>
+            Envie o desenho com material e quantidade e receba a análise da equipe com o orçamento.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#chamado" data-tipo="usinagem">Pedir orçamento <b aria-hidden="true">→</b></a>
+            <a class="btn btn-outline" href="https://wa.me/5531980251809?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20MSI%20e%20gostaria%20de%20um%20or%C3%A7amento%20de%20usinagem%20em%20torno%20CNC." target="_blank" rel="noopener">
+              <svg class="ico" aria-hidden="true"><use href="#i-whatsapp"/></svg> Enviar pelo WhatsApp
+            </a>
+          </div>
+          <div class="lab-tags">
+            <span>PDF</span><span>DWG</span><span>DXF</span><span>STEP</span>
+          </div>
+        </div>
+
+        <ol class="machining-steps">
+          <li><b>01</b><strong>Envie o desenho</strong><span>Desenho técnico em PDF, DWG, DXF ou STEP, com material e quantidade.</span></li>
+          <li><b>02</b><strong>Análise e orçamento</strong><span>A equipe avalia o desenho e retorna com prazo e valor.</span></li>
+          <li><b>03</b><strong>Usinagem em torno CNC</strong><span>Fabricação das peças conforme o desenho aprovado.</span></li>
+          <li><b>04</b><strong>Conferência e entrega</strong><span>Peças conferidas e prontas para retirada ou envio.</span></li>
+        </ol>
+      </div>
+    </section>
+
     <section class="section machines" id="maquinas">
       <div class="container">
         <div class="machine-header">
           <div>
-            <span class="eyebrow">03 • ESPECIALIDADE</span>
+            <span class="eyebrow">04 • ESPECIALIDADE</span>
             <h2>Máquinas que <span>atendemos</span></h2>
           </div>
           <p>Especialização no segmento de usinagem, incluindo equipamentos CNC e convencionais.</p>
@@ -230,7 +266,7 @@
     <section class="section contracts" id="contratos">
       <div class="container two-col contract-grid">
         <div>
-          <span class="eyebrow">04 • CONTINUIDADE OPERACIONAL</span>
+          <span class="eyebrow">05 • CONTINUIDADE OPERACIONAL</span>
           <h2>Contrato de manutenção para cuidar da sua <span>máquina.</span></h2>
           <p>
             A MSI oferece contratos de manutenção preditiva, preventiva e corretiva,
@@ -258,7 +294,7 @@
           <small>ELETRÔNICO INDUSTRIAL</small>
         </div>
         <div>
-          <span class="eyebrow">05 • LABORATÓRIO</span>
+          <span class="eyebrow">06 • LABORATÓRIO</span>
           <h2>Do chão de fábrica ao <span>laboratório.</span></h2>
           <p>
             Além do atendimento em campo, a MSI oferece suporte de manutenção em
@@ -279,7 +315,7 @@
     <section class="section coverage">
       <div class="container">
         <div class="section-heading centered">
-          <span class="eyebrow">06 • ÁREA DE ATUAÇÃO</span>
+          <span class="eyebrow">07 • ÁREA DE ATUAÇÃO</span>
           <h2>Atendimento <span>sem fronteiras.</span></h2>
           <p>Presença operacional e suporte técnico para clientes no Brasil e no exterior.</p>
         </div>
@@ -297,7 +333,7 @@
     <section class="cta" id="contato">
       <div class="container cta-inner">
         <div>
-          <span class="eyebrow">07 • FALE COM A MSI</span>
+          <span class="eyebrow">08 • FALE COM A MSI</span>
           <h2>Precisa colocar uma máquina <span>de volta em produção?</span></h2>
           <p>Entre em contato para conversar sobre manutenção, automação, laboratório ou contrato.</p>
         </div>
@@ -308,22 +344,35 @@
       </div>
     </section>
 
-    <section class="section ticket" id="chamado">
+    <section class="section ticket" id="chamado" data-modo="manutencao">
       <div class="container ticket-grid">
         <div class="ticket-intro">
-          <span class="eyebrow">08 • CHAMADO TÉCNICO</span>
-          <h2>Descreva o problema e <span>receba retorno da equipe.</span></h2>
-          <p>Quanto mais detalhes, mais rápido o diagnóstico: tipo de máquina, fabricante, modelo do comando, mensagem de alarme e fotos ajudam muito.</p>
-          <ul class="ticket-tips">
+          <span class="eyebrow">09 • CHAMADO E ORÇAMENTO</span>
+          <h2 class="only-manutencao">Descreva o problema e <span>receba retorno da equipe.</span></h2>
+          <h2 class="only-usinagem">Envie seu desenho e <span>receba o orçamento.</span></h2>
+          <p class="only-manutencao">Quanto mais detalhes, mais rápido o diagnóstico: tipo de máquina, fabricante, modelo do comando, mensagem de alarme e fotos ajudam muito.</p>
+          <p class="only-usinagem">Com o desenho, o material e a quantidade, a equipe consegue avaliar a peça e retornar com prazo e valor.</p>
+          <ul class="ticket-tips only-manutencao">
             <li>Foto da tela com o alarme</li>
             <li>Foto da plaqueta da máquina ou do equipamento</li>
             <li>O que aconteceu antes da falha</li>
+          </ul>
+          <ul class="ticket-tips only-usinagem">
+            <li>Desenho técnico com cotas (PDF, DWG, DXF ou STEP)</li>
+            <li>Material da peça</li>
+            <li>Quantidade e prazo desejado</li>
           </ul>
           <p class="ticket-alt">Prefere conversar? <a href="https://wa.me/5531980251809?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20MSI%20e%20gostaria%20de%20solicitar%20um%20atendimento." target="_blank" rel="noopener">Chame no WhatsApp</a>.</p>
         </div>
 
         <form class="ticket-form" id="ticketForm" novalidate
               data-api="https://msi-api.onrender.com/api/chamado">
+          <fieldset class="tipo-switch">
+            <legend>O que você precisa?</legend>
+            <label><input type="radio" name="tipo" value="manutencao" checked><span>Manutenção / suporte técnico</span></label>
+            <label><input type="radio" name="tipo" value="usinagem"><span>Orçamento de usinagem (torno CNC)</span></label>
+          </fieldset>
+
           <div class="field-row">
             <label>Nome *<input name="nome" required autocomplete="name" maxlength="120"></label>
             <label>Empresa<input name="empresa" autocomplete="organization" maxlength="120"></label>
@@ -332,7 +381,8 @@
             <label>Telefone / WhatsApp *<input name="telefone" type="tel" required autocomplete="tel" placeholder="(31) 99999-9999" maxlength="40"></label>
             <label>E-mail *<input name="email" type="email" required autocomplete="email" maxlength="160"></label>
           </div>
-          <div class="field-row">
+
+          <div class="field-row only-manutencao">
             <label>Cidade / UF<input name="cidade" placeholder="Contagem/MG" maxlength="120"></label>
             <label>Situação
               <select name="urgencia">
@@ -343,7 +393,7 @@
               </select>
             </label>
           </div>
-          <div class="field-row">
+          <div class="field-row only-manutencao">
             <label>Tipo de equipamento
               <select name="maquina">
                 <option value="">Selecione</option>
@@ -359,19 +409,35 @@
             </label>
             <label>Fabricante / modelo / comando<input name="modelo" placeholder="Ex.: Romi D800, Fanuc 0i-MF" maxlength="160"></label>
           </div>
-          <label>Descrição do problema *<textarea name="descricao" required rows="5" maxlength="4000" placeholder="Ex.: alarme 401 no eixo X ao ligar, começou depois de uma queda de energia..."></textarea></label>
-          <label class="file-field">Fotos ou PDF (até 5 arquivos, 5 MB cada)
-            <input name="fotos" type="file" multiple accept="image/jpeg,image/png,image/webp,image/heic,image/heif,application/pdf">
+
+          <div class="field-row only-usinagem">
+            <label>Material *<input name="material" maxlength="120" placeholder="Ex.: aço 1045, inox 304, alumínio" data-req-usinagem></label>
+            <label>Quantidade *<input name="quantidade" maxlength="60" inputmode="numeric" placeholder="Ex.: 50 peças" data-req-usinagem></label>
+          </div>
+          <div class="field-row only-usinagem">
+            <label>Prazo desejado<input name="prazo" maxlength="80" placeholder="Ex.: 15 dias"></label>
+            <label>Cidade / UF<input name="cidade_u" maxlength="120" placeholder="Contagem/MG"></label>
+          </div>
+
+          <label><span class="only-manutencao">Descrição do problema *</span><span class="only-usinagem">Detalhes da peça *</span>
+            <textarea name="descricao" required rows="5" maxlength="4000"
+              data-ph-manutencao="Ex.: alarme 401 no eixo X ao ligar, começou depois de uma queda de energia..."
+              data-ph-usinagem="Ex.: eixo com rosca M20, tratamento térmico, acabamento, tolerâncias importantes..."
+              placeholder="Ex.: alarme 401 no eixo X ao ligar, começou depois de uma queda de energia..."></textarea>
+          </label>
+          <label class="file-field"><span class="only-manutencao">Fotos ou PDF (opcional — até 5 arquivos, 5 MB cada)</span><span class="only-usinagem">Desenho e fotos — PDF, DWG, DXF, STEP ou imagem (até 5 arquivos, 5 MB cada)</span>
+            <input name="fotos" type="file" multiple accept=".jpg,.jpeg,.png,.webp,.heic,.heif,.pdf,.dwg,.dxf,.step,.stp,.igs,.iges">
           </label>
 
           <!-- armadilha para robôs: não preencher -->
           <div class="hp" aria-hidden="true"><label>Site<input name="website" tabindex="-1" autocomplete="off"></label></div>
 
           <label class="check"><input type="checkbox" name="consentimento" required>
-            <span>Autorizo a MSI a usar estes dados para responder ao meu chamado. Eles não serão compartilhados com terceiros.</span>
+            <span>Autorizo a MSI a usar estes dados para responder à minha solicitação. Eles não serão compartilhados com terceiros.</span>
           </label>
 
-          <button class="btn btn-primary" type="submit">Enviar chamado <b aria-hidden="true">→</b></button>
+          <button class="btn btn-whats" type="submit"><svg class="ico" aria-hidden="true"><use href="#i-whatsapp"/></svg> <span class="only-manutencao">Enviar chamado pelo WhatsApp</span><span class="only-usinagem">Pedir orçamento pelo WhatsApp</span></button>
+          <p class="form-note">Ao enviar, o WhatsApp abre com a mensagem pronta. É só tocar em Enviar.</p>
           <p class="form-status" role="status" aria-live="polite"></p>
         </form>
       </div>
