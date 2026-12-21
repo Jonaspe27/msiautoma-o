@@ -243,3 +243,44 @@ section[id]{scroll-margin-top:82px}
   .card-ico{margin-bottom:22px}
   .header-cta{padding:9px 12px}
 }
+
+/* ===== Chamado técnico ===== */
+.cta-actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn-dark-outline{border:2px solid #080808;color:#080808;white-space:nowrap}
+.btn-dark-outline:hover{background:#080808;color:var(--yellow)}
+.ticket{background:#090909}
+.ticket-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;align-items:start}
+.ticket-intro h2{margin:5px 0 20px}
+.ticket-intro p{color:#ababab;font-size:15px;margin-bottom:18px}
+.ticket-tips{list-style:none;margin:0 0 22px;display:grid;gap:10px}
+.ticket-tips li{color:#d4d4d4;font-size:15px;padding-left:22px;position:relative}
+.ticket-tips li:before{content:"";position:absolute;left:0;top:.6em;width:10px;height:2px;background:var(--yellow)}
+.ticket-alt a{color:var(--yellow);font-weight:700}
+.ticket-form{background:var(--dark2);border:1px solid var(--line);padding:32px;display:grid;gap:18px}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.ticket-form label{display:grid;gap:7px;color:#d4d4d4;font-size:13px;font-weight:600}
+.ticket-form input,.ticket-form select,.ticket-form textarea{width:100%;background:#0b0b0b;border:1px solid #333;color:var(--text);font:inherit;font-size:15px;font-weight:400;padding:12px 13px;border-radius:6px;transition:border-color .2s}
+.ticket-form textarea{resize:vertical;min-height:120px}
+.ticket-form select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#f4b400 50%),linear-gradient(135deg,#f4b400 50%,transparent 50%);background-position:calc(100% - 18px) 50%,calc(100% - 13px) 50%;background-size:5px 5px;background-repeat:no-repeat;padding-right:34px}
+.ticket-form input:focus,.ticket-form select:focus,.ticket-form textarea:focus{outline:none;border-color:var(--yellow)}
+.ticket-form [aria-invalid="true"]{border-color:#e5484d}
+.ticket-form input[type=file]{padding:10px;cursor:pointer}
+.ticket-form input[type=file]::file-selector-button{background:#222;color:#eee;border:1px solid #444;padding:7px 12px;border-radius:5px;margin-right:12px;cursor:pointer;font:inherit;font-size:13px}
+.check{grid-template-columns:20px 1fr!important;align-items:start;font-weight:400!important;color:#ababab!important}
+.check input{width:18px;height:18px;margin-top:2px;accent-color:var(--yellow)}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.ticket-form button{justify-self:start;border:0;cursor:pointer}
+.ticket-form button[disabled]{opacity:.6;cursor:wait;transform:none}
+.form-status{font-size:15px;min-height:1.4em}
+.form-status.ok{color:#4ade80}
+.form-status.err{color:#ff8a8a}
+.form-status a{color:var(--yellow);font-weight:700;text-decoration:underline}
+@media(max-width:960px){
+  .ticket-grid{grid-template-columns:1fr;gap:35px}
+}
+@media(max-width:600px){
+  .field-row{grid-template-columns:1fr}
+  .ticket-form{padding:22px}
+  .ticket-form button{justify-self:stretch}
+  .cta-actions .btn{width:100%}
+}

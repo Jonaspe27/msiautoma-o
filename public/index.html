@@ -68,7 +68,7 @@
   <header class="header">
     <div class="container header-inner">
       <a href="#inicio" class="brand">
-        <img src="logo-msi.webp" alt="MSI Automação Manutenção Industrial" width="680" height="382">
+        <img src="logo-msi.webp" alt="MSI Automação Manutenção Industrial" width="680" height="416">
       </a>
 
       <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mainNav">☰</button>
@@ -301,7 +301,79 @@
           <h2>Precisa colocar uma máquina <span>de volta em produção?</span></h2>
           <p>Entre em contato para conversar sobre manutenção, automação, laboratório ou contrato.</p>
         </div>
-        <a class="btn btn-primary btn-large" href="https://wa.me/5531980251809?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20MSI%20e%20gostaria%20de%20solicitar%20um%20atendimento." target="_blank" rel="noopener">Solicitar atendimento <b aria-hidden="true">→</b></a>
+        <div class="cta-actions">
+          <a class="btn btn-primary btn-large" href="https://wa.me/5531980251809?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20MSI%20e%20gostaria%20de%20solicitar%20um%20atendimento." target="_blank" rel="noopener">Chamar no WhatsApp <b aria-hidden="true">→</b></a>
+          <a class="btn btn-dark-outline btn-large" href="#chamado">Abrir chamado pelo site</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section ticket" id="chamado">
+      <div class="container ticket-grid">
+        <div class="ticket-intro">
+          <span class="eyebrow">08 • CHAMADO TÉCNICO</span>
+          <h2>Descreva o problema e <span>receba retorno da equipe.</span></h2>
+          <p>Quanto mais detalhes, mais rápido o diagnóstico: tipo de máquina, fabricante, modelo do comando, mensagem de alarme e fotos ajudam muito.</p>
+          <ul class="ticket-tips">
+            <li>Foto da tela com o alarme</li>
+            <li>Foto da plaqueta da máquina ou do equipamento</li>
+            <li>O que aconteceu antes da falha</li>
+          </ul>
+          <p class="ticket-alt">Prefere conversar? <a href="https://wa.me/5531980251809?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20MSI%20e%20gostaria%20de%20solicitar%20um%20atendimento." target="_blank" rel="noopener">Chame no WhatsApp</a>.</p>
+        </div>
+
+        <form class="ticket-form" id="ticketForm" novalidate
+              data-api="https://msi-api.onrender.com/api/chamado">
+          <div class="field-row">
+            <label>Nome *<input name="nome" required autocomplete="name" maxlength="120"></label>
+            <label>Empresa<input name="empresa" autocomplete="organization" maxlength="120"></label>
+          </div>
+          <div class="field-row">
+            <label>Telefone / WhatsApp *<input name="telefone" type="tel" required autocomplete="tel" placeholder="(31) 99999-9999" maxlength="40"></label>
+            <label>E-mail *<input name="email" type="email" required autocomplete="email" maxlength="160"></label>
+          </div>
+          <div class="field-row">
+            <label>Cidade / UF<input name="cidade" placeholder="Contagem/MG" maxlength="120"></label>
+            <label>Situação
+              <select name="urgencia">
+                <option>Máquina parada</option>
+                <option>Funcionando com falha</option>
+                <option>Preventiva / orçamento</option>
+                <option>Envio para laboratório</option>
+              </select>
+            </label>
+          </div>
+          <div class="field-row">
+            <label>Tipo de equipamento
+              <select name="maquina">
+                <option value="">Selecione</option>
+                <option>Torno</option>
+                <option>Fresa</option>
+                <option>Centro de usinagem</option>
+                <option>Máquina portal</option>
+                <option>Oxicorte</option>
+                <option>Painel elétrico / automação</option>
+                <option>Placa ou equipamento eletrônico</option>
+                <option>Outro</option>
+              </select>
+            </label>
+            <label>Fabricante / modelo / comando<input name="modelo" placeholder="Ex.: Romi D800, Fanuc 0i-MF" maxlength="160"></label>
+          </div>
+          <label>Descrição do problema *<textarea name="descricao" required rows="5" maxlength="4000" placeholder="Ex.: alarme 401 no eixo X ao ligar, começou depois de uma queda de energia..."></textarea></label>
+          <label class="file-field">Fotos ou PDF (até 5 arquivos, 5 MB cada)
+            <input name="fotos" type="file" multiple accept="image/jpeg,image/png,image/webp,image/heic,image/heif,application/pdf">
+          </label>
+
+          <!-- armadilha para robôs: não preencher -->
+          <div class="hp" aria-hidden="true"><label>Site<input name="website" tabindex="-1" autocomplete="off"></label></div>
+
+          <label class="check"><input type="checkbox" name="consentimento" required>
+            <span>Autorizo a MSI a usar estes dados para responder ao meu chamado. Eles não serão compartilhados com terceiros.</span>
+          </label>
+
+          <button class="btn btn-primary" type="submit">Enviar chamado <b aria-hidden="true">→</b></button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
       </div>
     </section>
 
@@ -334,7 +406,7 @@
 
   <footer>
     <div class="container footer-inner">
-      <img src="logo-msi.webp" alt="MSI" width="680" height="382" loading="lazy">
+      <img src="logo-msi.webp" alt="MSI" width="680" height="416" loading="lazy">
       <div>
         <p>MSI — Automação & Manutenção Industrial</p>
         <small>© <span id="year">2026</span> MSI. Todos os direitos reservados.</small>
