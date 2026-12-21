@@ -163,3 +163,15 @@ if (form) {
     if (!win) location.href = url;
   });
 }
+
+// Banner "NOVO": pode ser fechado (lembra a escolha neste navegador)
+const promo = document.getElementById("promoBar");
+if (promo) {
+  let closed = false;
+  try { closed = localStorage.getItem("msi-promo-cnc") === "fechado"; } catch (e) {}
+  if (closed) document.body.classList.add("promo-closed");
+  promo.querySelector(".promo-close").addEventListener("click", () => {
+    document.body.classList.add("promo-closed");
+    try { localStorage.setItem("msi-promo-cnc", "fechado"); } catch (e) {}
+  });
+}
